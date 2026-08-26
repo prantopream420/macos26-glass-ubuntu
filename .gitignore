@@ -1,0 +1,4 @@
+# Local installer backups and downloaded build sources
+*.dconf
+.cache/
+work/
