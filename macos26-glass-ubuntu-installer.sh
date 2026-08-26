@@ -380,15 +380,41 @@ extension_gsetting "$DOCK_UUID" org.gnome.shell.extensions.dash-to-dock apply-cu
 
 extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.panel blur true
 extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.panel customize true
-extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.panel sigma 40
-extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.panel brightness 0.78
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.panel sigma 70
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.panel brightness 0.62
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.panel color "(0.035, 0.045, 0.075, 0.42)"
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.panel noise-amount 0.025
 extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.panel static-blur false
 extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.dash-to-dock blur true
 extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.dash-to-dock customize true
-extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.dash-to-dock sigma 40
-extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.dash-to-dock brightness 0.78
-extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.dash-to-dock corner-radius 22
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.dash-to-dock sigma 70
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.dash-to-dock brightness 0.66
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.dash-to-dock color "(0.035, 0.045, 0.075, 0.38)"
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.dash-to-dock noise-amount 0.025
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.dash-to-dock corner-radius 24
 extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.dash-to-dock static-blur false
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.overview customize true
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.overview sigma 65
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.overview brightness 0.58
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.overview color "(0.035, 0.045, 0.075, 0.45)"
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.appfolder customize true
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.appfolder sigma 80
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.appfolder brightness 0.42
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.appfolder color "(0.035, 0.045, 0.075, 0.48)"
+# Dynamic per-window blur: focused windows remain fully opaque/readable while
+# unfocused windows are softened to make overlaps and shell overlays legible.
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.applications blur true
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.applications enable-all true
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.applications static-blur false
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.applications customize true
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.applications sigma 55
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.applications brightness 0.78
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.applications color "(0.025, 0.035, 0.06, 0.22)"
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.applications opacity 175
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.applications dynamic-opacity true
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.applications corner-radius 18
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.applications blur-on-overview true
+extension_gsetting "$BLUR_UUID" org.gnome.shell.extensions.blur-my-shell.applications noise-amount 0.018
 
 bash "${GTK_SOURCE}/tweaks.sh" --dash-to-dock || warn 'The theme could not patch Dash to Dock CSS; the dock itself is still installed.'
 
